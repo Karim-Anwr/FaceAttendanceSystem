@@ -26,9 +26,15 @@ A professional **Face Recognition Attendance System** with **Anti-Spoofing**, de
 
 ## 🖼 Screenshots
 
-![Dashboard](photos/Screenshot 2025-11-22 191430.png)  
-![Detection](photos/Screenshot 2025-11-22 205354.png)  
-![Spoof Attempts](photos/Screenshot 2025-11-22 191526.png)
+### Dashboard
+![Dashboard](photos/dashboard.png)
+
+### Face Detection & Recognition
+![Detection](photos/detection.png)
+
+### Spoof Attempts Log
+![Spoof Attempts](photos/spoof_attempts.png)
+
 
 ---
 
