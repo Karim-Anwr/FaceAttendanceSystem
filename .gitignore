@@ -1,0 +1,19 @@
+
+# Large models
+*.onnx
+*.pth
+
+# Virtual environment
+karim_env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# Logs & temp
+*.log
