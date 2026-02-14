@@ -26,9 +26,9 @@ A professional **Face Recognition Attendance System** with **Anti-Spoofing**, de
 
 ## 🖼 Screenshots
 
-![Dashboard](D:/Computer Vision/Projects/Attendance System using CV (s)/photos/Screenshot 2025-11-22 191430.png)  
-![Detection](D:/Computer Vision/Projects/Attendance System using CV (s)/photos/Screenshot 2025-11-22 205354.png)  
-![Spoof Attempts](D:/Computer Vision/Projects/Attendance System using CV (s)/photos/Screenshot 2025-11-22 191526.png)
+![Dashboard](photos/Screenshot 2025-11-22 191430.png)  
+![Detection](photos/Screenshot 2025-11-22 205354.png)  
+![Spoof Attempts](photos/Screenshot 2025-11-22 191526.png)
 
 ---
 
